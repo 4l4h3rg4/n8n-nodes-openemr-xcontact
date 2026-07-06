@@ -1,0 +1,59 @@
+{
+	"name": "n8n-nodes-openemr-xcontact",
+	"version": "0.1.0",
+	"description": "n8n community node for the OpenEMR Standard API.",
+	"license": "MIT",
+	"homepage": "https://github.com/4l4h3rg4/n8n-nodes-openemr-xcontact",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"openemr",
+		"healthcare",
+		"ehr",
+		"emr",
+		"automation"
+	],
+	"author": {
+		"name": "XContact",
+		"email": "dev@xcontact.cl"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/4l4h3rg4/n8n-nodes-openemr-xcontact.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test:helpers": "npm run build && node scripts/test_openemr_patient_helpers.cjs",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/OpenEmrOAuth2Api.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/OpenEmr/OpenEmr.node.js"
+		]
+	},
+	"devDependencies": {
+		"@eslint/js": "9.29.0",
+		"@n8n/node-cli": "0.33.1",
+		"eslint": "9.29.0",
+		"n8n-workflow": "^2.16.0",
+		"prettier": "3.8.3",
+		"release-it": "20.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

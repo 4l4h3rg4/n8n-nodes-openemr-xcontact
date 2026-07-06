@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-openemr-xcontact",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Health"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://www.open-emr.org/wiki/index.php/OpenEMR_API"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://www.open-emr.org/wiki/index.php/OpenEMR_API"
+			}
+		]
+	}
+}
